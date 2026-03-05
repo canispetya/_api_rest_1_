@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API REST #1 - Rick and Morty</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Consumo de API REST - Rick and Morty</h1>
+      <p>
+        Botones para: listar personajes, agrupar por especie y mostrar ficha individual.
+        Incluye optimización: se consulta la API solo la primera vez.
+      </p>
+      <p class="hint">Tip: abre la consola (F12) para ver cuándo se hace fetch o se usa caché.</p>
+    </header>
+
+    <section class="card">
+      <h2>Acciones</h2>
+
+      <div class="buttons">
+        <button id="btnFetch">Obtener 10 personajes</button>
+        <button id="btnListar" class="secondary">Mostrar lista (local)</button>
+        <button id="btnAgrupar" class="secondary">Agrupar por especie</button>
+      </div>
+
+      <div class="row">
+        <label class="field">
+          Ficha individual (por ID):
+          <select id="selectPersonaje" disabled>
+            <option value="">Primero obtén los personajes…</option>
+          </select>
+        </label>
+        <button id="btnFicha" class="secondary" disabled>Mostrar ficha</button>
+      </div>
+
+      <div class="status">
+        <span id="statusText">Estado: esperando acción…</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Salida</h2>
+      <div id="output" class="output">
+        <p class="muted">Aquí se mostrará la lista / agrupación / ficha.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
